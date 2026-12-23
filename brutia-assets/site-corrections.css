@@ -97,3 +97,21 @@
   outline: 3px solid #ffd34f;
   outline-offset: 3px;
 }
+
+/* Keep the registration pill from wrapping or covering the wordmark on narrow phones. */
+.site-nav .nav-cta {
+  white-space: nowrap;
+}
+@media (max-width: 420px) {
+  .site-nav nav .nav-cta {
+    display: none;
+  }
+}
+
+/* Privacy sentence: remove the link padding that looked like extra spaces. */
+.consent a {
+  display: inline;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+}
