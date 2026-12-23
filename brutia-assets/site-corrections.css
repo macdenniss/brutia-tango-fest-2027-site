@@ -131,6 +131,7 @@
   letter-spacing: 0.02em;
   text-transform: none;
   gap: 10px;
+  flex-shrink: 0;
 }
 .site-nav .brand img {
   width: 62px;
@@ -203,7 +204,7 @@
   }
   .site-nav .language-switcher a {
     min-height: 30px;
-    padding: 0 8px;
+    padding: 0 6px;
   }
   .site-nav .language-flag,
   .site-nav .language-divider {
