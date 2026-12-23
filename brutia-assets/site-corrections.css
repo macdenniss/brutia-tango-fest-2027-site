@@ -133,19 +133,85 @@
   gap: 10px;
 }
 .site-nav .brand img {
-  width: 44px;
-  height: 44px;
+  width: 62px;
+  height: 62px;
   border: 0;
   border-radius: 0;
   padding: 0;
   background: transparent;
 }
 .site-nav .brand span {
-  font-size: 16px;
+  font-size: 18px;
   white-space: nowrap;
 }
-@media (max-width: 420px) {
+
+/* Match the PeperTango navbar height; menu type stays larger than the previous Brutia sizes. */
+.site-nav {
+  height: 88px;
+  padding: 0 5%;
+  box-sizing: border-box;
+}
+.site-nav nav {
+  font-size: 17px;
+}
+.site-nav nav > a {
+  font-size: 17px;
+  font-weight: 700;
+}
+.site-nav .nav-cta {
+  font-size: 17px;
+  padding: 10px 18px;
+}
+.site-nav .language-switcher {
+  font-size: 16px;
+  min-height: 48px;
+}
+.site-nav .language-switcher a {
+  min-height: 42px;
+}
+.section[id],
+#registration-form,
+#top {
+  scroll-margin-top: 104px;
+}
+
+@media (max-width: 768px) {
+  .site-nav {
+    height: 64px;
+    padding: 0 5%;
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
   .site-nav .brand { gap: 8px; }
-  .site-nav .brand img { width: 36px; height: 36px; }
-  .site-nav .brand span { font-size: 15px; }
+  .site-nav .brand img { width: 44px; height: 44px; }
+  .site-nav .brand span { font-size: 16px; }
+  .site-nav nav {
+    width: auto;
+    gap: 8px;
+  }
+  .site-nav nav .nav-cta {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+  .site-nav .language-switcher {
+    min-height: 34px;
+    margin-left: 0;
+    padding: 2px;
+    font-size: 14px;
+  }
+  .site-nav .language-switcher a {
+    min-height: 30px;
+    padding: 0 8px;
+  }
+  .site-nav .language-flag,
+  .site-nav .language-divider {
+    display: none;
+  }
+  .section[id],
+  #registration-form,
+  #top {
+    scroll-margin-top: 80px;
+  }
 }
