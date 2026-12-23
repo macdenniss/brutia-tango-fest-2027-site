@@ -98,13 +98,23 @@
   outline-offset: 3px;
 }
 
-/* Keep the registration pill from wrapping or covering the wordmark on narrow phones. */
+/* One registration control in the navbar: the highlighted button. */
 .site-nav .nav-cta {
   white-space: nowrap;
 }
 @media (max-width: 420px) {
+  .site-nav {
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+  .site-nav nav {
+    width: 100%;
+    justify-content: space-between;
+  }
   .site-nav nav .nav-cta {
-    display: none;
+    display: inline-flex;
+    padding: 8px 12px;
+    font-size: 13px;
   }
 }
 
@@ -126,9 +136,9 @@
   width: 44px;
   height: 44px;
   border: 0;
-  border-radius: 50%;
+  border-radius: 0;
   padding: 0;
-  background: #fff;
+  background: transparent;
 }
 .site-nav .brand span {
   font-size: 16px;
